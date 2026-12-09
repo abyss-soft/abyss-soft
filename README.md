@@ -21,11 +21,19 @@
 
 #### Frontend & UI Performance
 
+- **[auto-parts-price-search](https://github.com/abyss-soft/auto-parts-price-search)**
+  _Поиск автозапчастей и сравнение предложений._ React-приложение для поиска производителей детали и сравнения цен и остатков по складам; состояние управляется с помощью Redux Toolkit.
+
 - **[vue-ag-grid-tree](https://github.com/abyss-soft/vue-ag-grid-tree)**  
   _Высоконагруженные интерфейсы и обработка данных._ Реализация сложных древовидных структур (Tree Data), оптимизация UI-рендеринга и минимизация перерисовок при работе с большими массивами информации.
 
 - **[vue-rest-api-federal](https://github.com/abyss-soft/vue-rest-api-federal)**  
   _Архитектурный паттерн масштабируемого клиентского приложения._ Модульное разделение кодовой базы, изоляция сетевого слоя (API Interceptors), строгая типизация моделей данных без использования `any`.
+
+#### Vue & Nuxt
+
+- **[todo-vue-nuxt](https://github.com/abyss-soft/todo-vue-nuxt)**
+  _Управление сложным клиентским состоянием._ Приложение на Nuxt 3, TypeScript и Pinia с отменой и повтором изменений, восстановлением черновиков и обработкой изменений из других вкладок; логика покрыта тестами.
 
 #### Browser Automation, Network & Tooling
 
